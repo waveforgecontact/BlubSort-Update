@@ -64,7 +64,8 @@
         "react-native-google-mobile-ads",
         {
           "androidAppId": "ca-app-pub-4166860490841357~9244078897",
-          "iosAppId": "ca-app-pub-3940256099942544~1458002511"
+          "iosAppId": "ca-app-pub-3940256099942544~1458002511",
+          "skAdNetworkItems": ["cstr6suwn9.skadnetwork"]
         }
       ],
       [
@@ -80,6 +81,12 @@
       "@react-native-firebase/crashlytics",
       "@react-native-google-signin/google-signin",
       "expo-apple-authentication",
+      [
+        "expo-tracking-transparency",
+        {
+          "userTrackingPermission": "Your data will be used to show you more relevant ads."
+        }
+      ],
       [
         "expo-build-properties",
         {

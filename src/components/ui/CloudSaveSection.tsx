@@ -1,10 +1,13 @@
+import * as AppleAuthentication from 'expo-apple-authentication';
 import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import { Alert, Pressable, StyleSheet, Text, View } from 'react-native';
+import { Alert, Platform, Pressable, StyleSheet, Text, View } from 'react-native';
 import Svg, { Path } from 'react-native-svg';
 
 import {
   deleteCloudAccount,
+  isAppleUser,
+  signInWithApple,
   signInWithGoogle,
   signOutCloud,
   useCloudUser,
@@ -52,7 +55,19 @@ function CheckDot() {
   );
 }
 
-// Ayarlar ekranına eklenen "Google ile bağla" kartı.
+// Apple ile girişte Google logosu yerine gösterilen bulut ikonu.
+function CloudIcon({ size }: { size: number }) {
+  return (
+    <Svg width={size} height={size} viewBox="0 0 24 24">
+      <Path
+        d="M7 18a4.5 4.5 0 0 1-.5-9A6 6 0 0 1 18 10a4 4 0 0 1-.5 8H7z"
+        fill="#4fc3f7"
+      />
+    </Svg>
+  );
+}
+
+// Ayarlar ekranına eklenen "hesap bağla" kartı.
 export function CloudSaveSection() {
   const { t } = useTranslation();
   const user = useCloudUser();
@@ -96,7 +111,11 @@ export function CloudSaveSection() {
     <View style={[styles.card, user ? styles.cardOn : styles.cardOff]}>
       <View style={styles.header}>
         <View style={styles.badge}>
-          <GoogleG size={26} />
+          {(user ? isAppleUser(user) : Platform.OS === 'ios') ? (
+            <CloudIcon size={28} />
+          ) : (
+            <GoogleG size={26} />
+          )}
           {user ? <CheckDot /> : null}
         </View>
         <View style={styles.headerTexts}>
@@ -104,7 +123,9 @@ export function CloudSaveSection() {
           <Text style={styles.hint}>
             {user
               ? t('cloud.signedInAs', { name: user.email ?? user.displayName ?? '', defaultValue: 'Signed in as {{name}}' })
-              : t('cloud.hint', { defaultValue: 'Link your Google account to keep your progress on a new phone.' })}
+              : Platform.OS === 'ios'
+                ? t('cloud.hintIos', { defaultValue: 'Sign in to keep your progress on a new phone.' })
+                : t('cloud.hint', { defaultValue: 'Link your Google account to keep your progress on a new phone.' })}
           </Text>
         </View>
       </View>
@@ -127,16 +148,27 @@ export function CloudSaveSection() {
           </Pressable>
         </View>
       ) : (
-        <Pressable
-          disabled={busy}
-          onPress={() => void run(signInWithGoogle)}
-          accessibilityRole="button"
-          accessibilityLabel={signInLabel}
-          style={({ pressed }) => [styles.btn, styles.btnGoogle, pressed && styles.pressed, busy && styles.dim]}
-        >
-          <GoogleG size={22} />
-          <Text style={styles.btnGoogleText}>{signInLabel}</Text>
-        </Pressable>
+        <View style={styles.signInButtons}>
+          {Platform.OS === 'ios' ? (
+            <AppleAuthentication.AppleAuthenticationButton
+              buttonType={AppleAuthentication.AppleAuthenticationButtonType.SIGN_IN}
+              buttonStyle={AppleAuthentication.AppleAuthenticationButtonStyle.WHITE}
+              cornerRadius={14}
+              style={styles.btnApple}
+              onPress={() => void run(signInWithApple)}
+            />
+          ) : null}
+          <Pressable
+            disabled={busy}
+            onPress={() => void run(signInWithGoogle)}
+            accessibilityRole="button"
+            accessibilityLabel={signInLabel}
+            style={({ pressed }) => [styles.btn, styles.btnGoogle, pressed && styles.pressed, busy && styles.dim]}
+          >
+            <GoogleG size={22} />
+            <Text style={styles.btnGoogleText}>{signInLabel}</Text>
+          </Pressable>
+        </View>
       )}
     </View>
   );
@@ -196,8 +228,12 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
     paddingHorizontal: 10,
   },
+  signInButtons: { gap: 10 },
+  btnApple: { height: 52, alignSelf: 'stretch' },
   // Google'ın standart beyaz düğme görünümü.
   btnGoogle: {
+    // Dikey dizilimde btn'deki flex: 1 düğmeyi ezmesin.
+    flex: 0,
     minHeight: 52,
     backgroundColor: '#ffffff',
     borderBottomColor: '#b9c4cf',

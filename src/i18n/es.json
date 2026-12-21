@@ -138,6 +138,7 @@
   "cloud": {
     "title": "Guarda tu progreso",
     "hint": "Vincula tu cuenta de Google para conservar tu progreso en otro móvil.",
+    "hintIos": "Inicia sesión para conservar tu progreso en otro móvil.",
     "signedInAs": "Sesión iniciada como {{name}}",
     "signIn": "Iniciar sesión con Google",
     "signOut": "Cerrar sesión",

@@ -1,17 +1,21 @@
 import {
+  AppleAuthProvider,
   GoogleAuthProvider,
   deleteUser,
   getAuth,
   onAuthStateChanged,
   reauthenticateWithCredential,
+  revokeToken,
   signInWithCredential,
   signOut as firebaseSignOut,
 } from '@react-native-firebase/auth';
 import { deleteDoc, doc, getDoc, getFirestore, setDoc } from '@react-native-firebase/firestore';
 import { GoogleSignin } from '@react-native-google-signin/google-signin';
+import * as AppleAuthentication from 'expo-apple-authentication';
+import * as Crypto from 'expo-crypto';
 import i18n from 'i18next';
 import { useEffect, useState } from 'react';
-import { Alert, AppState } from 'react-native';
+import { Alert, AppState, Platform } from 'react-native';
 
 import type { PlayerState } from '@/game/types';
 import { restorePurchases } from '@/purchases';
@@ -184,7 +188,7 @@ async function resolve(forUid: string) {
       await push();
     }
     await mmkvStorage.setItem(LINKED_KEY, forUid);
-    // Reklam kaldırma gibi satın alımlar Google Play hesabından geri yüklenir.
+    // Reklam kaldırma gibi satın alımlar mağaza hesabından (Google Play / App Store) geri yüklenir.
     void restorePurchases();
   } catch {
     // Çevrimdışı olabilir: uygulama öne gelince tekrar denenir.
@@ -245,6 +249,36 @@ export async function signInWithGoogle(): Promise<boolean> {
   return true;
 }
 
+// iOS "Apple ile Giriş". Kullanıcı vazgeçerse null döner.
+async function appleCredential() {
+  const rawNonce = Crypto.randomUUID();
+  const hashedNonce = await Crypto.digestStringAsync(Crypto.CryptoDigestAlgorithm.SHA256, rawNonce);
+  try {
+    const res = await AppleAuthentication.signInAsync({
+      requestedScopes: [AppleAuthentication.AppleAuthenticationScope.EMAIL],
+      nonce: hashedNonce,
+    });
+    if (!res.identityToken) return null;
+    return {
+      credential: AppleAuthProvider.credential(res.identityToken, rawNonce),
+      authorizationCode: res.authorizationCode,
+    };
+  } catch (e) {
+    if ((e as { code?: string }).code === 'ERR_REQUEST_CANCELED') return null;
+    throw e;
+  }
+}
+
+export async function signInWithApple(): Promise<boolean> {
+  const apple = await appleCredential();
+  if (!apple) return false;
+  await signInWithCredential(getAuth(), apple.credential);
+  return true;
+}
+
+export const isAppleUser = (user: CloudUser) =>
+  user.providerData.some((p) => p.providerId === 'apple.com');
+
 export async function signOutCloud() {
   await flush();
   stop();
@@ -260,10 +294,20 @@ export async function signOutCloud() {
 export async function deleteCloudAccount(): Promise<boolean> {
   const user = getAuth().currentUser;
   if (!user) return false;
-  const cred = await googleCredential();
-  if (!cred) return false;
-  stop();
-  await reauthenticateWithCredential(user, cred);
+  // Silmeden önce kullanıcı, giriş yaptığı sağlayıcıyla yeniden doğrulanır.
+  if (Platform.OS === 'ios' && isAppleUser(user)) {
+    const apple = await appleCredential();
+    if (!apple) return false;
+    stop();
+    await reauthenticateWithCredential(user, apple.credential);
+    // Apple, hesap silinirken "Apple ile Giriş" token'ının da iptal edilmesini ister.
+    if (apple.authorizationCode) await revokeToken(getAuth(), apple.authorizationCode);
+  } else {
+    const cred = await googleCredential();
+    if (!cred) return false;
+    stop();
+    await reauthenticateWithCredential(user, cred);
+  }
   await deleteDoc(userRef(user.uid));
   await deleteUser(user);
   try {

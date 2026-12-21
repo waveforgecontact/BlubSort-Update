@@ -138,6 +138,7 @@
   "cloud": {
     "title": "Salve seu progresso",
     "hint": "Vincule sua conta Google para manter o progresso em outro celular.",
+    "hintIos": "Entre para manter o progresso em outro celular.",
     "signedInAs": "Conectado como {{name}}",
     "signIn": "Entrar com o Google",
     "signOut": "Sair",

@@ -135,6 +135,7 @@
   "cloud": {
       "title": "Save your progress",
       "hint": "Link your Google account to keep your progress on a new phone.",
+      "hintIos": "Sign in to keep your progress on a new phone.",
       "signedInAs": "Signed in as {{name}}",
       "signIn": "Sign in with Google",
       "signOut": "Sign out",

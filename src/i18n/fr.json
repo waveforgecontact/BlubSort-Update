@@ -138,6 +138,7 @@
   "cloud": {
     "title": "Sauvegarde ta progression",
     "hint": "Associe ton compte Google pour garder ta progression sur un nouveau téléphone.",
+    "hintIos": "Connecte-toi pour garder ta progression sur un nouveau téléphone.",
     "signedInAs": "Connecté en tant que {{name}}",
     "signIn": "Se connecter avec Google",
     "signOut": "Se déconnecter",

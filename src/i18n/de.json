@@ -138,6 +138,7 @@
   "cloud": {
     "title": "Fortschritt sichern",
     "hint": "Verknüpfe dein Google-Konto, um den Fortschritt auf einem neuen Handy zu behalten.",
+    "hintIos": "Melde dich an, um den Fortschritt auf einem neuen Handy zu behalten.",
     "signedInAs": "Angemeldet als {{name}}",
     "signIn": "Mit Google anmelden",
     "signOut": "Abmelden",

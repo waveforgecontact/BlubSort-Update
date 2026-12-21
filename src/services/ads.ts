@@ -1,6 +1,9 @@
+import * as TrackingTransparency from 'expo-tracking-transparency';
 import { useSyncExternalStore } from 'react';
+import { AppState, Platform } from 'react-native';
 import mobileAds, {
   AdEventType,
+  AdsConsent,
   InterstitialAd,
   RewardedAd,
   RewardedAdEventType,
@@ -13,10 +16,24 @@ import { useGameStore } from '@/store/gameStore';
 
 // __DEV__ iken her zaman Google'ın test ID'leri kullanılır (kendi reklamına tıklama riski yok).
 // Release build'de gerçek ad unit ID'leri kullanılır.
+const RELEASE_UNIT_IDS = Platform.select({
+  // TODO: Yayından önce AdMob'da açılan iOS reklam birimi ID'leriyle değiştir.
+  ios: {
+    interstitial: TestIds.INTERSTITIAL,
+    rewarded: TestIds.REWARDED,
+    banner: TestIds.BANNER,
+  },
+  default: {
+    interstitial: 'ca-app-pub-4166860490841357/7743119950',
+    rewarded: 'ca-app-pub-4166860490841357/5621273510',
+    banner: 'ca-app-pub-4166860490841357/5113087185',
+  },
+});
+
 export const AD_UNIT_IDS = {
-  interstitial: __DEV__ ? TestIds.INTERSTITIAL : 'ca-app-pub-4166860490841357/7743119950',
-  rewarded: __DEV__ ? TestIds.REWARDED : 'ca-app-pub-4166860490841357/5621273510',
-  banner: __DEV__ ? TestIds.BANNER : 'ca-app-pub-4166860490841357/5113087185',
+  interstitial: __DEV__ ? TestIds.INTERSTITIAL : RELEASE_UNIT_IDS.interstitial,
+  rewarded: __DEV__ ? TestIds.REWARDED : RELEASE_UNIT_IDS.rewarded,
+  banner: __DEV__ ? TestIds.BANNER : RELEASE_UNIT_IDS.banner,
 };
 
 // Kaç level'da bir interstitial gösterilsin
@@ -41,6 +58,35 @@ type AdHooks = {
 function errorCode(e: unknown): string {
   const anyE = e as any;
   return String(anyE?.code ?? anyE?.message ?? 'unknown').slice(0, 40);
+}
+
+// iOS izin penceresi yalnızca uygulama ön plandayken açılır.
+function waitUntilActive(): Promise<void> {
+  if (AppState.currentState === 'active') return Promise.resolve();
+  return new Promise((resolve) => {
+    const sub = AppState.addEventListener('change', (s) => {
+      if (s !== 'active') return;
+      sub.remove();
+      resolve();
+    });
+  });
+}
+
+// iOS: önce onay formu (AdMob panelinde tanımlıysa), sonra takip izni (ATT).
+// Hata olursa ya da izin verilmezse reklamlar yine başlar.
+async function requestIosConsent() {
+  if (Platform.OS !== 'ios') return;
+  await waitUntilActive();
+  try {
+    await AdsConsent.gatherConsent();
+  } catch (e) {
+    console.warn('[Ads] consent failed', e);
+  }
+  try {
+    await TrackingTransparency.requestTrackingPermissionsAsync();
+  } catch (e) {
+    console.warn('[Ads] tracking permission failed', e);
+  }
 }
 
 class AdManagerClass {
@@ -84,6 +130,8 @@ class AdManagerClass {
     if (this.initialized) return;
     this.initialized = true;
     this.hooks = hooks;
+
+    await requestIosConsent();
 
     try {
       await mobileAds().initialize();

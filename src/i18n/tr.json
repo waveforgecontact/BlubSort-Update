@@ -133,6 +133,7 @@
   "cloud": {
     "title": "İlerlemeni kaydet",
     "hint": "Google hesabını bağla, yeni telefonda ilerlemen kaybolmasın.",
+    "hintIos": "Giriş yap, yeni telefonda ilerlemen kaybolmasın.",
     "signedInAs": "{{name}} ile giriş yapıldı",
     "signIn": "Google ile giriş yap",
     "signOut": "Çıkış yap",
