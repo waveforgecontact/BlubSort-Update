@@ -1,0 +1,269 @@
+{
+  "common": {
+    "plusPercent": "+{{pct}}%"
+  },
+  "rarity": {
+    "common": "Comum",
+    "rare": "Raro",
+    "epic": "Épico",
+    "legendary": "Lendário"
+  },
+  "tabs": {
+    "aquarium": "Aquário",
+    "shop": "Loja",
+    "collection": "Coleção",
+    "settings": "Ajustes"
+  },
+  "home": {
+    "fedBonusHint": "Alimente-os: +{{n}}% de bônus!",
+    "bonusUp": "Bônus +{{n}}%",
+    "removeAds": "Sem anúncios",
+    "play": "Jogar",
+    "level": "Nível",
+    "eggs_one": "Você tem {{count}} ovo, abra-o",
+    "eggs_other": "Você tem {{count}} ovos, abra-os",
+    "pearls": "Pérolas",
+    "bonus": "Bônus",
+    "fish": "Peixes",
+    "feed": "Alimentar · {{count}}",
+    "getFood": "Obter ração",
+    "feedAll": "Alimentar famintos ({{count}})",
+    "mood": {
+      "happy": [
+        "Estou feliz! 💙",
+        "O melhor aquário de todos!",
+        "Splash! Obrigado por cuidar de mim 🫧",
+        "A vida é boa aqui 🐟"
+      ],
+      "hungry": [
+        "Estou ficando com fome…",
+        "Já é hora do lanche?",
+        "Minha barriga está roncando…",
+        "Tem comida para mim?"
+      ],
+      "sad": [
+        "Estou com tanta fome… me alimente 😢",
+        "Por favor… só um pouquinho?",
+        "Faz tanto tempo que não como 💧",
+        "Sinto sua falta… e dos petiscos 😢"
+      ]
+    },
+    "emptyAquarium": "Você ainda não tem peixes. Jogue um nível e abra um ovo."
+  },
+  "collection": {
+    "title": "Coleção",
+    "bonus": "Bônus",
+    "all": "Todos",
+    "unknown": "???",
+    "emptyFilter": "Ainda não há peixes desta raridade.",
+    "specialTitle": "Criaturas especiais",
+    "specialSub": "Somente na loja",
+    "special": "Especial",
+    "inStore": "Na loja",
+    "fish": "Peixes",
+    "a11yOwned": "{{name}}, {{label}}",
+    "a11yBonus": ", {{pct}}% de bônus",
+    "a11yLocked": "Ainda não desbloqueado, {{label}}"
+  },
+  "settings": {
+    "title": "Ajustes",
+    "sound": "Som",
+    "soundHint": "Efeitos do jogo",
+    "music": "Música",
+    "musicHint": "Música de fundo",
+    "haptics": "Vibração",
+    "hapticsHint": "Resposta tátil",
+    "feedback": "Feedback",
+    "feedbackHint": "Envie ideias e erros",
+    "privacy": "Política de privacidade",
+    "privacyHint": "Como usamos seus dados",
+    "version": "Versão {{v}}",
+    "levelsPlayed": "Níveis jogados",
+    "totalMoves": "Total de jogadas"
+  },
+  "shop": {
+    "adPearls": {
+      "left": "Restam hoje: {{n}}",
+      "watch": "▶ Ver anúncio"
+    },
+    "title": "Loja",
+    "collection": "Coleção",
+    "open": "Abrir",
+    "buy": "Comprar",
+    "owned": "Você tem: {{n}}",
+    "missing_one": "Falta {{count}} pérola",
+    "missing_other": "Faltam {{count}} pérolas",
+    "accessories": "Acessórios",
+    "accessoriesHint": "Decore seu aquário. Toque para dar vida.",
+    "use": "Usar",
+    "remove": "Remover",
+    "backgrounds": "Fundos",
+    "backgroundsHint": "Escolha o fundo do jogo. Os bloqueados abrem ao chegar ao nível.",
+    "aquariumBackgrounds": "Fundos de aquário",
+    "aquariumBackgroundsHint": "Aparecem só no aquário. Comprados com pérolas.",
+    "defaultBackground": "Padrão",
+    "select": "Escolher",
+    "selected": "Escolhido",
+    "shopFish": "Criaturas especiais",
+    "shopFishHint": "Não nascem de ovos, só com pérolas. Não dão bônus e entram na sua coleção.",
+    "shopFishOwned": "Seu",
+    "unlockAt": "Abre no nível {{n}}",
+    "locked": "Bloqueado",
+    "a11yBuy": "Comprar {{name}}, {{price}} pérolas",
+    "egg": {
+      "normal": {
+        "name": "Ovo normal",
+        "sub": "Um peixe surpresa nasce dele"
+      },
+      "rare": {
+        "name": "Ovo raro",
+        "sub": "Uma surpresa ainda mais especial espera"
+      }
+    },
+    "food": {
+      "name": "Ração para peixes",
+      "sub": "Toque num peixe e alimente. Eles adoram!",
+      "stock": "Em estoque: {{count}}"
+    }
+  },
+  "daily": {
+    "title": "Sequência diária",
+    "streak": "Sequência de {{n}} dias",
+    "start": "Comece sua sequência!",
+    "day": "Dia {{n}}",
+    "claim": "Resgatar",
+    "claimed": "Volte amanhã",
+    "close": "Fechar"
+  },
+  "cloud": {
+    "title": "Salve seu progresso",
+    "hint": "Vincule sua conta Google para manter o progresso em outro celular.",
+    "signedInAs": "Conectado como {{name}}",
+    "signIn": "Entrar com o Google",
+    "signOut": "Sair",
+    "deleteAccount": "Excluir conta",
+    "deleteTitle": "Excluir conta?",
+    "deleteBody": "Seu save na nuvem e sua conta serão excluídos. O progresso neste aparelho fica.",
+    "delete": "Excluir",
+    "cancel": "Cancelar",
+    "error": "Algo deu errado. Verifique a conexão e tente de novo.",
+    "conflictTitle": "Dois saves encontrados",
+    "conflictBody": "Nuvem: nível {{cloud}}\nEste aparelho: nível {{local}}\n\nO que você não escolher será substituído.",
+    "useCloud": "Usar a nuvem",
+    "useLocal": "Usar este aparelho",
+    "updateTitle": "Atualização necessária",
+    "updateBody": "Seu save na nuvem é de uma versão mais nova. Atualize o jogo para sincronizar."
+  },
+  "play": {
+    "specialFish": "{{name}} espera você na loja!",
+    "home": "‹ Início",
+    "level": "Nível {{n}}",
+    "moves": "Jogadas: {{n}}",
+    "stuck": "Sem jogadas. Desfaça, adicione um pote ou reinicie.",
+    "bossDone": "Nível chefe concluído!",
+    "levelDone": "Nível {{n}} concluído!",
+    "solvedIn_one": "Resolvido em {{count}} jogada",
+    "solvedIn_other": "Resolvido em {{count}} jogadas",
+    "pearls_one": "+{{count}} pérola",
+    "pearls_other": "+{{count}} pérolas",
+    "bonus": "Bônus de peixes: +{{n}}%",
+    "hiddenBonus": "Bônus de peixes ocultos: +{{n}}%",
+    "eggRare": "+1 ovo raro",
+    "eggNormal": "+1 ovo normal",
+    "noReward": "Você já concluiu este nível, sem recompensa.",
+    "next": "Continuar",
+    "homeLink": "Início",
+    "loadFailed": "Não foi possível carregar o nível",
+    "levelInfo": "Você tem {{owned}}/{{total}} destes peixes",
+    "levelInfoBonus": "Você tem {{owned}}/{{total}} peixes · bônus +{{bonus}}%",
+    "levelInfoNone": "Você ainda não tem peixes deste nível",
+    "adFailed": "Não foi possível mostrar o anúncio, tente já já.",
+    "doubleReward": "Ver anúncio · +{{count}} pérolas",
+    "doubled": "Dobrado! +{{count}} pérolas",
+    "helpers": {
+      "undo": "Desfazer",
+      "extraJar": "Pote",
+      "hint": "Dica",
+      "restart": "Reiniciar"
+    }
+  },
+  "feedback": {
+    "title": "Feedback",
+    "subtitle": "Envie uma ideia, sugestão ou erro.",
+    "messagePlaceholder": "Sua mensagem...",
+    "emailPlaceholder": "E-mail (opcional, se quiser resposta)",
+    "send": "Enviar",
+    "sending": "Enviando...",
+    "cancel": "Cancelar",
+    "close": "Fechar",
+    "thanksTitle": "Obrigado!",
+    "thanksBody": "Recebemos sua mensagem.",
+    "errorEmpty": "Escreva uma mensagem.",
+    "errorEmail": "O e-mail não parece válido.",
+    "errorSend": "Não foi possível enviar. Verifique a conexão.",
+    "privacyNote": "Sua mensagem e e-mail (se informado) são usados apenas para responder e melhorar o jogo."
+  },
+  "eggModal": {
+    "cracking": "O ovo está chocando...",
+    "tapToSkip": "Toque para pular",
+    "isNew": "NOVO!",
+    "duplicate": "Já está na sua coleção",
+    "bonus": "bônus",
+    "great": "Ótimo!",
+    "another": "Abrir outro"
+  },
+  "iap": {
+    "title": "Pacotes de pérolas",
+    "noAds": "Remover anúncios",
+    "noAdsSub": "Jogue sem anúncios",
+    "noAdsActive": "Anúncios desativados",
+    "restore": "Restaurar compras",
+    "thanks": "Obrigado!",
+    "pending": "Pagamento aguardando aprovação.",
+    "error": "Compra não concluída. Tente de novo.",
+    "restored": "Suas compras foram verificadas.",
+    "restoreError": "Falha ao restaurar."
+  },
+  "refill": {
+    "title": "Acabou: {{name}}",
+    "sub": "Ganhe mais para continuar",
+    "watch": "Ver vídeo  +{{amount}}",
+    "buy_one": "{{count}} pérola  +{{amount}}",
+    "buy_other": "{{count}} pérolas  +{{amount}}",
+    "cancel": "Cancelar"
+  },
+  "fishCard": {
+    "greet": "Que bom que você voltou!",
+    "openName": "Me dê um nome",
+    "open": "Ver ficha",
+    "namePlaceholder": "Me dê um nome ✎",
+    "days": "dias com você",
+    "fed": "vezes alimentado",
+    "favOn": "♥ Favorito",
+    "favOff": "♡ Adicionar aos favoritos",
+    "favFull": "Você pode ter até {{n}} favoritos"
+  },
+  "promo": {
+    "tag": "Nosso outro jogo",
+    "hint": "Tire os navios e resolva o quebra-cabeça!",
+    "play": "Jogar"
+  },
+  "decor": {
+    "bg-50": "Colunas antigas",
+    "bg-100": "Navio naufragado",
+    "bg-150": "Cidade perdida",
+    "bg-coral": "Jardim de coral",
+    "bg-forest": "Floresta",
+    "bg-glacier": "Geleira",
+    "bg-crystal": "Caverna de cristal",
+    "acc-chest": "Baú do tesouro",
+    "acc-clam": "Ostra com pérola",
+    "acc-ship": "Destroços de navio",
+    "acc-anchor": "Âncora velha",
+    "acc-skull": "Caveira pirata",
+    "aq-pirate": "Cemitério pirata",
+    "aq-cute": "Recife fofo",
+    "aq-glacier": "Caverna glacial",
+    "aq-night": "Noite"
+  }
+}

@@ -1,0 +1,269 @@
+{
+  "common": {
+    "plusPercent": "+{{pct}} %"
+  },
+  "rarity": {
+    "common": "Gewöhnlich",
+    "rare": "Selten",
+    "epic": "Episch",
+    "legendary": "Legendär"
+  },
+  "tabs": {
+    "aquarium": "Aquarium",
+    "shop": "Shop",
+    "collection": "Sammlung",
+    "settings": "Optionen"
+  },
+  "home": {
+    "fedBonusHint": "Füttere sie: +{{n}} % Bonus!",
+    "bonusUp": "Bonus +{{n}} %",
+    "removeAds": "Werbefrei",
+    "play": "Spielen",
+    "level": "Level",
+    "eggs_one": "Du hast {{count}} Ei, öffne es",
+    "eggs_other": "Du hast {{count}} Eier, öffne sie",
+    "pearls": "Perlen",
+    "bonus": "Bonus",
+    "fish": "Fische",
+    "feed": "Füttern · {{count}}",
+    "getFood": "Futter holen",
+    "feedAll": "Hungrige füttern ({{count}})",
+    "mood": {
+      "happy": [
+        "Ich bin glücklich! 💙",
+        "Das beste Aquarium überhaupt!",
+        "Platsch! Danke, dass du dich kümmerst 🫧",
+        "Hier lässt es sich leben 🐟"
+      ],
+      "hungry": [
+        "Ich bekomme Hunger…",
+        "Ist schon Snackzeit?",
+        "Mein Bauch knurrt…",
+        "Hast du Futter für mich?"
+      ],
+      "sad": [
+        "Ich habe solchen Hunger… füttere mich 😢",
+        "Bitte… nur ein bisschen Futter?",
+        "Ich habe so lange nichts gegessen 💧",
+        "Ich vermisse dich… und die Snacks 😢"
+      ]
+    },
+    "emptyAquarium": "Noch keine Fische. Spiele ein Level und öffne ein Ei."
+  },
+  "collection": {
+    "title": "Sammlung",
+    "bonus": "Bonus",
+    "all": "Alle",
+    "unknown": "???",
+    "emptyFilter": "Noch keine Fische dieser Seltenheit.",
+    "specialTitle": "Besondere Wesen",
+    "specialSub": "Nur im Shop",
+    "special": "Spezial",
+    "inStore": "Im Shop",
+    "fish": "Fische",
+    "a11yOwned": "{{name}}, {{label}}",
+    "a11yBonus": ", {{pct}} % Bonus",
+    "a11yLocked": "Noch nicht freigeschaltet, {{label}}"
+  },
+  "settings": {
+    "title": "Einstellungen",
+    "sound": "Ton",
+    "soundHint": "Spieleffekte",
+    "music": "Musik",
+    "musicHint": "Hintergrundmusik",
+    "haptics": "Vibration",
+    "hapticsHint": "Haptisches Feedback",
+    "feedback": "Feedback",
+    "feedbackHint": "Ideen und Fehler melden",
+    "privacy": "Datenschutz",
+    "privacyHint": "Wie wir deine Daten nutzen",
+    "version": "Version {{v}}",
+    "levelsPlayed": "Gespielte Level",
+    "totalMoves": "Züge insgesamt"
+  },
+  "shop": {
+    "adPearls": {
+      "left": "Heute noch: {{n}}",
+      "watch": "▶ Werbung"
+    },
+    "title": "Shop",
+    "collection": "Sammlung",
+    "open": "Öffnen",
+    "buy": "Kaufen",
+    "owned": "Besitz: {{n}}",
+    "missing_one": "{{count}} Perle fehlt",
+    "missing_other": "{{count}} Perlen fehlen",
+    "accessories": "Zubehör",
+    "accessoriesHint": "Schmücke dein Aquarium. Tippe zum Beleben.",
+    "use": "Nutzen",
+    "remove": "Entfernen",
+    "backgrounds": "Hintergründe",
+    "backgroundsHint": "Wähle den Spielhintergrund. Gesperrte öffnen sich mit dem Level.",
+    "aquariumBackgrounds": "Aquarium-Hintergründe",
+    "aquariumBackgroundsHint": "Nur im Aquarium sichtbar. Mit Perlen kaufbar.",
+    "defaultBackground": "Standard",
+    "select": "Wählen",
+    "selected": "Gewählt",
+    "shopFish": "Besondere Wesen",
+    "shopFishHint": "Sie schlüpfen nicht aus Eiern, nur für Perlen. Kein Bonus, aber Teil deiner Sammlung.",
+    "shopFishOwned": "Gekauft",
+    "unlockAt": "Ab Level {{n}}",
+    "locked": "Gesperrt",
+    "a11yBuy": "{{name}} kaufen, {{price}} Perlen",
+    "egg": {
+      "normal": {
+        "name": "Normales Ei",
+        "sub": "Ein Überraschungsfisch schlüpft"
+      },
+      "rare": {
+        "name": "Seltenes Ei",
+        "sub": "Eine noch besondere Überraschung wartet"
+      }
+    },
+    "food": {
+      "name": "Fischfutter",
+      "sub": "Tippe auf einen Fisch und füttere ihn!",
+      "stock": "Vorrat: {{count}}"
+    }
+  },
+  "daily": {
+    "title": "Tagesserie",
+    "streak": "{{n}}-Tage-Serie",
+    "start": "Starte deine Serie!",
+    "day": "Tag {{n}}",
+    "claim": "Abholen",
+    "claimed": "Komm morgen wieder",
+    "close": "Schließen"
+  },
+  "cloud": {
+    "title": "Fortschritt sichern",
+    "hint": "Verknüpfe dein Google-Konto, um den Fortschritt auf einem neuen Handy zu behalten.",
+    "signedInAs": "Angemeldet als {{name}}",
+    "signIn": "Mit Google anmelden",
+    "signOut": "Abmelden",
+    "deleteAccount": "Konto löschen",
+    "deleteTitle": "Konto löschen?",
+    "deleteBody": "Cloud-Spielstand und Konto werden gelöscht. Der Fortschritt auf diesem Gerät bleibt.",
+    "delete": "Löschen",
+    "cancel": "Abbrechen",
+    "error": "Etwas ist schiefgelaufen. Prüfe die Verbindung und versuche es erneut.",
+    "conflictTitle": "Zwei Spielstände gefunden",
+    "conflictBody": "Cloud: Level {{cloud}}\nDieses Gerät: Level {{local}}\n\nDer andere Stand wird überschrieben.",
+    "useCloud": "Cloud nutzen",
+    "useLocal": "Dieses Gerät nutzen",
+    "updateTitle": "Update erforderlich",
+    "updateBody": "Dein Cloud-Spielstand stammt von einer neueren Version. Bitte aktualisiere das Spiel."
+  },
+  "play": {
+    "specialFish": "{{name}} wartet im Shop!",
+    "home": "‹ Start",
+    "level": "Level {{n}}",
+    "moves": "Züge: {{n}}",
+    "stuck": "Keine Züge mehr. Rückgängig, Extra-Glas oder neu starten.",
+    "bossDone": "Boss-Level geschafft!",
+    "levelDone": "Level {{n}} geschafft!",
+    "solvedIn_one": "In {{count}} Zug gelöst",
+    "solvedIn_other": "In {{count}} Zügen gelöst",
+    "pearls_one": "+{{count}} Perle",
+    "pearls_other": "+{{count}} Perlen",
+    "bonus": "Fischbonus: +{{n}} %",
+    "hiddenBonus": "Bonus verdeckte Fische: +{{n}} %",
+    "eggRare": "+1 seltenes Ei",
+    "eggNormal": "+1 normales Ei",
+    "noReward": "Level bereits abgeschlossen, keine Belohnung.",
+    "next": "Weiter",
+    "homeLink": "Startseite",
+    "loadFailed": "Level konnte nicht geladen werden",
+    "levelInfo": "Du hast {{owned}}/{{total}} dieser Fische",
+    "levelInfoBonus": "{{owned}}/{{total}} Fische · Bonus +{{bonus}} %",
+    "levelInfoNone": "Noch keine Fische aus diesem Level",
+    "adFailed": "Werbung nicht verfügbar, versuche es gleich erneut.",
+    "doubleReward": "Werbung ansehen · +{{count}} Perlen",
+    "doubled": "Verdoppelt! +{{count}} Perlen",
+    "helpers": {
+      "undo": "Zurück",
+      "extraJar": "Glas",
+      "hint": "Tipp",
+      "restart": "Neustart"
+    }
+  },
+  "feedback": {
+    "title": "Feedback",
+    "subtitle": "Teile eine Idee, einen Vorschlag oder Fehler.",
+    "messagePlaceholder": "Deine Nachricht...",
+    "emailPlaceholder": "E-Mail (optional, für eine Antwort)",
+    "send": "Senden",
+    "sending": "Wird gesendet...",
+    "cancel": "Abbrechen",
+    "close": "Schließen",
+    "thanksTitle": "Danke!",
+    "thanksBody": "Deine Nachricht ist angekommen.",
+    "errorEmpty": "Bitte schreibe eine Nachricht.",
+    "errorEmail": "Die E-Mail-Adresse scheint ungültig.",
+    "errorSend": "Senden fehlgeschlagen. Prüfe deine Verbindung.",
+    "privacyNote": "Nachricht und E-Mail (falls angegeben) nutzen wir nur für Antworten und zur Verbesserung des Spiels."
+  },
+  "eggModal": {
+    "cracking": "Das Ei bricht auf...",
+    "tapToSkip": "Tippen zum Überspringen",
+    "isNew": "NEU!",
+    "duplicate": "Schon in deiner Sammlung",
+    "bonus": "Bonus",
+    "great": "Super!",
+    "another": "Noch eins öffnen"
+  },
+  "iap": {
+    "title": "Perlenpakete",
+    "noAds": "Werbung entfernen",
+    "noAdsSub": "Ohne Werbung spielen",
+    "noAdsActive": "Werbung ist aus",
+    "restore": "Käufe wiederherstellen",
+    "thanks": "Danke!",
+    "pending": "Zahlung wartet auf Freigabe.",
+    "error": "Kauf fehlgeschlagen. Versuche es erneut.",
+    "restored": "Deine Käufe wurden geprüft.",
+    "restoreError": "Wiederherstellung fehlgeschlagen."
+  },
+  "refill": {
+    "title": "{{name}} aufgebraucht",
+    "sub": "Hol dir mehr, um weiterzuspielen",
+    "watch": "Video ansehen  +{{amount}}",
+    "buy_one": "{{count}} Perle  +{{amount}}",
+    "buy_other": "{{count}} Perlen  +{{amount}}",
+    "cancel": "Abbrechen"
+  },
+  "fishCard": {
+    "greet": "Willkommen zurück!",
+    "openName": "Benenne mich",
+    "open": "Karte ansehen",
+    "namePlaceholder": "Gib mir einen Namen ✎",
+    "days": "Tage bei dir",
+    "fed": "mal gefüttert",
+    "favOn": "♥ Favorit",
+    "favOff": "♡ Zu Favoriten",
+    "favFull": "Höchstens {{n}} Favoriten möglich"
+  },
+  "promo": {
+    "tag": "Unser anderes Spiel",
+    "hint": "Bring die Schiffe raus und löse das Rätsel!",
+    "play": "Spielen"
+  },
+  "decor": {
+    "bg-50": "Antike Säulen",
+    "bg-100": "Gesunkenes Schiff",
+    "bg-150": "Verlorene Stadt",
+    "bg-coral": "Korallengarten",
+    "bg-forest": "Wald",
+    "bg-glacier": "Gletscher",
+    "bg-crystal": "Kristallhöhle",
+    "acc-chest": "Schatztruhe",
+    "acc-clam": "Perlenmuschel",
+    "acc-ship": "Schiffswrack",
+    "acc-anchor": "Alter Anker",
+    "acc-skull": "Piratenschädel",
+    "aq-pirate": "Piratenfriedhof",
+    "aq-cute": "Süßes Riff",
+    "aq-glacier": "Gletscherhöhle",
+    "aq-night": "Nacht"
+  }
+}

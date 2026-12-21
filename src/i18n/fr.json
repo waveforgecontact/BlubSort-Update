@@ -1,0 +1,269 @@
+{
+  "common": {
+    "plusPercent": "+{{pct}} %"
+  },
+  "rarity": {
+    "common": "Commun",
+    "rare": "Rare",
+    "epic": "Épique",
+    "legendary": "Légendaire"
+  },
+  "tabs": {
+    "aquarium": "Aquarium",
+    "shop": "Boutique",
+    "collection": "Collection",
+    "settings": "Réglages"
+  },
+  "home": {
+    "fedBonusHint": "Nourris-les : +{{n}} % de bonus !",
+    "bonusUp": "Bonus +{{n}} %",
+    "removeAds": "Sans pub",
+    "play": "Jouer",
+    "level": "Niveau",
+    "eggs_one": "Tu as {{count}} œuf, ouvre-le",
+    "eggs_other": "Tu as {{count}} œufs, ouvre-les",
+    "pearls": "Perles",
+    "bonus": "Bonus",
+    "fish": "Poissons",
+    "feed": "Nourrir · {{count}}",
+    "getFood": "Acheter à manger",
+    "feedAll": "Nourrir les affamés ({{count}})",
+    "mood": {
+      "happy": [
+        "Je suis heureux ! 💙",
+        "Le meilleur aquarium du monde !",
+        "Plouf ! Merci de t'occuper de moi 🫧",
+        "La vie est belle ici 🐟"
+      ],
+      "hungry": [
+        "Je commence à avoir faim…",
+        "C'est l'heure du goûter ?",
+        "Mon ventre gargouille…",
+        "Tu as à manger pour moi ?"
+      ],
+      "sad": [
+        "J'ai si faim… nourris-moi 😢",
+        "S'il te plaît… juste un peu ?",
+        "Ça fait si longtemps que je n'ai pas mangé 💧",
+        "Tu me manques… les friandises aussi 😢"
+      ]
+    },
+    "emptyAquarium": "Pas encore de poissons. Joue un niveau et ouvre un œuf."
+  },
+  "collection": {
+    "title": "Collection",
+    "bonus": "Bonus",
+    "all": "Tous",
+    "unknown": "???",
+    "emptyFilter": "Aucun poisson de cette rareté.",
+    "specialTitle": "Créatures spéciales",
+    "specialSub": "Uniquement en boutique",
+    "special": "Spécial",
+    "inStore": "En boutique",
+    "fish": "Poissons",
+    "a11yOwned": "{{name}}, {{label}}",
+    "a11yBonus": ", {{pct}} % de bonus",
+    "a11yLocked": "Pas encore débloqué, {{label}}"
+  },
+  "settings": {
+    "title": "Réglages",
+    "sound": "Son",
+    "soundHint": "Effets du jeu",
+    "music": "Musique",
+    "musicHint": "Musique de fond",
+    "haptics": "Vibration",
+    "hapticsHint": "Retour tactile",
+    "feedback": "Avis",
+    "feedbackHint": "Partage idées et bugs",
+    "privacy": "Politique de confidentialité",
+    "privacyHint": "Comment nous utilisons tes données",
+    "version": "Version {{v}}",
+    "levelsPlayed": "Niveaux joués",
+    "totalMoves": "Coups au total"
+  },
+  "shop": {
+    "adPearls": {
+      "left": "Restant aujourd'hui : {{n}}",
+      "watch": "▶ Voir une pub"
+    },
+    "title": "Boutique",
+    "collection": "Collection",
+    "open": "Ouvrir",
+    "buy": "Acheter",
+    "owned": "Possédés : {{n}}",
+    "missing_one": "Il manque {{count}} perle",
+    "missing_other": "Il manque {{count}} perles",
+    "accessories": "Accessoires",
+    "accessoriesHint": "Décore ton aquarium. Touche-les pour les animer.",
+    "use": "Utiliser",
+    "remove": "Retirer",
+    "backgrounds": "Fonds",
+    "backgroundsHint": "Choisis le fond du jeu. Les fonds verrouillés s'ouvrent au niveau requis.",
+    "aquariumBackgrounds": "Fonds d'aquarium",
+    "aquariumBackgroundsHint": "Visibles dans l'aquarium. S'achètent avec des perles.",
+    "defaultBackground": "Par défaut",
+    "select": "Choisir",
+    "selected": "Choisi",
+    "shopFish": "Créatures spéciales",
+    "shopFishHint": "Elles n'éclosent pas, elles s'achètent avec des perles. Sans bonus, ajoutées à ta collection.",
+    "shopFishOwned": "Acquis",
+    "unlockAt": "Débloqué au niveau {{n}}",
+    "locked": "Verrouillé",
+    "a11yBuy": "Acheter {{name}}, {{price}} perles",
+    "egg": {
+      "normal": {
+        "name": "Œuf normal",
+        "sub": "Un poisson surprise en sort"
+      },
+      "rare": {
+        "name": "Œuf rare",
+        "sub": "Une surprise encore plus spéciale t'attend"
+      }
+    },
+    "food": {
+      "name": "Nourriture",
+      "sub": "Touche un poisson puis nourris-le. Il adore !",
+      "stock": "En stock : {{count}}"
+    }
+  },
+  "daily": {
+    "title": "Série quotidienne",
+    "streak": "Série de {{n}} jours",
+    "start": "Lance ta série !",
+    "day": "Jour {{n}}",
+    "claim": "Récupérer",
+    "claimed": "Reviens demain",
+    "close": "Fermer"
+  },
+  "cloud": {
+    "title": "Sauvegarde ta progression",
+    "hint": "Associe ton compte Google pour garder ta progression sur un nouveau téléphone.",
+    "signedInAs": "Connecté en tant que {{name}}",
+    "signIn": "Se connecter avec Google",
+    "signOut": "Se déconnecter",
+    "deleteAccount": "Supprimer le compte",
+    "deleteTitle": "Supprimer le compte ?",
+    "deleteBody": "Ton compte et ta sauvegarde cloud seront supprimés. La progression sur cet appareil reste.",
+    "delete": "Supprimer",
+    "cancel": "Annuler",
+    "error": "Une erreur s'est produite. Vérifie ta connexion et réessaie.",
+    "conflictTitle": "Deux sauvegardes trouvées",
+    "conflictBody": "Cloud : niveau {{cloud}}\nCet appareil : niveau {{local}}\n\nL'autre sera écrasée.",
+    "useCloud": "Garder le cloud",
+    "useLocal": "Garder cet appareil",
+    "updateTitle": "Mise à jour requise",
+    "updateBody": "Ta sauvegarde cloud vient d'une version plus récente. Mets le jeu à jour."
+  },
+  "play": {
+    "specialFish": "{{name}} t'attend en boutique !",
+    "home": "‹ Accueil",
+    "level": "Niveau {{n}}",
+    "moves": "Coups : {{n}}",
+    "stuck": "Plus de coups. Annule, ajoute un bocal ou recommence.",
+    "bossDone": "Niveau boss réussi !",
+    "levelDone": "Niveau {{n}} réussi !",
+    "solvedIn_one": "Résolu en {{count}} coup",
+    "solvedIn_other": "Résolu en {{count}} coups",
+    "pearls_one": "+{{count}} perle",
+    "pearls_other": "+{{count}} perles",
+    "bonus": "Bonus poissons : +{{n}} %",
+    "hiddenBonus": "Bonus poissons cachés : +{{n}} %",
+    "eggRare": "+1 œuf rare",
+    "eggNormal": "+1 œuf normal",
+    "noReward": "Niveau déjà terminé, pas de récompense.",
+    "next": "Continuer",
+    "homeLink": "Accueil",
+    "loadFailed": "Impossible de charger le niveau",
+    "levelInfo": "Tu as {{owned}}/{{total}} de ces poissons",
+    "levelInfoBonus": "{{owned}}/{{total}} poissons · bonus +{{bonus}} %",
+    "levelInfoNone": "Aucun poisson de ce niveau pour l'instant",
+    "adFailed": "Impossible d'afficher la pub, réessaie dans un instant.",
+    "doubleReward": "Voir une pub · +{{count}} perles",
+    "doubled": "Doublé ! +{{count}} perles",
+    "helpers": {
+      "undo": "Annuler",
+      "extraJar": "Bocal",
+      "hint": "Indice",
+      "restart": "Rejouer"
+    }
+  },
+  "feedback": {
+    "title": "Avis",
+    "subtitle": "Partage une idée, une suggestion ou un bug.",
+    "messagePlaceholder": "Ton message...",
+    "emailPlaceholder": "E-mail (facultatif, pour une réponse)",
+    "send": "Envoyer",
+    "sending": "Envoi...",
+    "cancel": "Annuler",
+    "close": "Fermer",
+    "thanksTitle": "Merci !",
+    "thanksBody": "Ton message nous est parvenu.",
+    "errorEmpty": "Écris un message.",
+    "errorEmail": "L'adresse e-mail semble invalide.",
+    "errorSend": "Envoi impossible. Vérifie ta connexion.",
+    "privacyNote": "Ton message et ton e-mail (si saisi) servent uniquement à te répondre et à améliorer le jeu."
+  },
+  "eggModal": {
+    "cracking": "L'œuf éclot...",
+    "tapToSkip": "Touche pour passer",
+    "isNew": "NOUVEAU !",
+    "duplicate": "Déjà dans ta collection",
+    "bonus": "bonus",
+    "great": "Super !",
+    "another": "En ouvrir un autre"
+  },
+  "iap": {
+    "title": "Packs de perles",
+    "noAds": "Supprimer les pubs",
+    "noAdsSub": "Joue sans pub",
+    "noAdsActive": "Pubs désactivées",
+    "restore": "Restaurer les achats",
+    "thanks": "Merci !",
+    "pending": "Paiement en attente d'approbation.",
+    "error": "Achat non finalisé. Réessaie.",
+    "restored": "Tes achats ont été vérifiés.",
+    "restoreError": "Échec de la restauration."
+  },
+  "refill": {
+    "title": "Plus de {{name}}",
+    "sub": "Gagnes-en pour continuer",
+    "watch": "Voir une vidéo  +{{amount}}",
+    "buy_one": "{{count}} perle  +{{amount}}",
+    "buy_other": "{{count}} perles  +{{amount}}",
+    "cancel": "Annuler"
+  },
+  "fishCard": {
+    "greet": "Content de te revoir !",
+    "openName": "Nomme-moi",
+    "open": "Voir la fiche",
+    "namePlaceholder": "Donne-moi un nom ✎",
+    "days": "jours avec toi",
+    "fed": "fois nourri",
+    "favOn": "♥ Favori",
+    "favOff": "♡ Ajouter aux favoris",
+    "favFull": "{{n}} favoris maximum"
+  },
+  "promo": {
+    "tag": "Notre autre jeu",
+    "hint": "Fais sortir les navires et résous le puzzle !",
+    "play": "Jouer"
+  },
+  "decor": {
+    "bg-50": "Colonnes antiques",
+    "bg-100": "Navire englouti",
+    "bg-150": "Cité perdue",
+    "bg-coral": "Jardin de corail",
+    "bg-forest": "Forêt",
+    "bg-glacier": "Glacier",
+    "bg-crystal": "Grotte de cristal",
+    "acc-chest": "Coffre au trésor",
+    "acc-clam": "Palourde perlière",
+    "acc-ship": "Épave",
+    "acc-anchor": "Vieille ancre",
+    "acc-skull": "Crâne pirate",
+    "aq-pirate": "Cimetière pirate",
+    "aq-cute": "Récif mignon",
+    "aq-glacier": "Grotte glaciaire",
+    "aq-night": "Nuit"
+  }
+}
