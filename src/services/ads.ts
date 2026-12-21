@@ -17,11 +17,10 @@ import { useGameStore } from '@/store/gameStore';
 // __DEV__ iken her zaman Google'ın test ID'leri kullanılır (kendi reklamına tıklama riski yok).
 // Release build'de gerçek ad unit ID'leri kullanılır.
 const RELEASE_UNIT_IDS = Platform.select({
-  // TODO: Yayından önce AdMob'da açılan iOS reklam birimi ID'leriyle değiştir.
   ios: {
-    interstitial: TestIds.INTERSTITIAL,
-    rewarded: TestIds.REWARDED,
-    banner: TestIds.BANNER,
+    interstitial: 'ca-app-pub-4166860490841357/3712367809',
+    rewarded: 'ca-app-pub-4166860490841357/3382717825',
+    banner: 'ca-app-pub-4166860490841357/8417899570',
   },
   default: {
     interstitial: 'ca-app-pub-4166860490841357/7743119950',
